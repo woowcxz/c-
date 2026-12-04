@@ -1,0 +1,5 @@
+# DSH sandbox ACL audit reports (local only, never commit)
+.acl-reports/
+
+# local ssh known_hosts
+.ssh/
